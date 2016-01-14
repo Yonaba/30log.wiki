@@ -26,3 +26,4 @@ local class = require '30log'
 * [[Inheritance]]
 * [[Introspection]]
 * [[Mixins]]
+* [[Singleton pattern]]
