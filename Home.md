@@ -23,4 +23,4 @@ local class = require '30log'
 * [[Instances]]
 * [[Methods]]
 * [[Metamethods]]
-
+* [[Inheritance]]
