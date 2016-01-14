@@ -3,7 +3,7 @@
 ## Installation
 
 Download the [latest stable release](https://github.com/Yonaba/30log/releases) of *30log*.   
-Current release is [1.0.0](https://github.com/Yonaba/30log/releases/tag/30log-1.0.0-1). See [[Version History]].
+Current release is [1.0.0](https://github.com/Yonaba/30log/releases/tag/30log-1.0.0-1). See [[Version history]].
 
 Alternatively, you can also get the latest up-to-date version using [LuaRocks](http://luarocks.org/).
 
