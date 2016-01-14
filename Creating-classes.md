@@ -31,7 +31,7 @@ Window.height = 100
 *30log* provides a shortcut, for convenience : passing an optional `params` table (with named keys) as a second argument to `class()`.
 
 ```lua
-Window = class("Window", {width = 150, height = 100})
+local Window = class("Window", {width = 150, height = 100})
 print(Window.width) -- outputs 150
 print(Window.height) -- outputs 100
 ````
@@ -48,7 +48,7 @@ print(Window) -- outputs "class 'Window' (table: 0x0002cdc0)"
 In case the class has not any named defined, it is considered to be an _unnamed class_, and this will be reported by a question mark symbol.
 
 ```lua
-Window = class(nil, {width = 150, height = 100})
+local Window = class(nil, {width = 150, height = 100})
 print(Window) -- outputs "class '?' (table: 0x0002cdb8)"
 ````
 
@@ -56,7 +56,7 @@ This feature is mostly meant for debugging purposes.
 Though, the ability is left to the user to define his own `__tostring` metamethod for any class metatable.
 
 ```lua
-Window = class('Window')
+local Window = class('Window')
 getmetatable(Window).__tostring = function(t)
   return "I am class "..(t.name)
 end
