@@ -24,3 +24,5 @@ local class = require '30log'
 * [[Methods]]
 * [[Metamethods]]
 * [[Inheritance]]
+* [[Introspection]]
+* [[Mixins]]
