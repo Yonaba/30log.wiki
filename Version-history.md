@@ -1,5 +1,3 @@
-##Version history
-
 ###[1.0.0](https://github.com/Yonaba/30log/releases/tag/30log-1.0.0-1)
 *Release date : 01/09/2015*
 
