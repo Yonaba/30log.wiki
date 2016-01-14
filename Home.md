@@ -13,7 +13,7 @@ luarocks install 30log
 
 Then, add *30log* in your code.
 
-````
+```lua
 local class = require '30log'
 ````
 
