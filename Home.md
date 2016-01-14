@@ -19,6 +19,7 @@ local class = require '30log'
 
 ## Resources
 
-*  
+* [[Creating classes]]
+* [[Instances]]
 
 
