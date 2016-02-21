@@ -25,7 +25,7 @@ print(aWindow:getArea()) -- outputs 120000
 print(aButton:getArea()) -- outputs 5000
 ````
 
-`clas:includes()` returns _true_ when a class includes a specific `mixin`.
+`class:includes()` returns _true_ when a class includes a specific `mixin`.
 
 ```lua
 print(Window:includes(Geometry)) -- true
