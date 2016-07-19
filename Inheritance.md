@@ -16,7 +16,7 @@ A subclass has an attribute named `super` which points to its superclass.
 print(Frame.super) -- outputs "class 'Window' (table: 0x0002ceb8)"
 ````
 
-A subclass have its own copies of its superclass attributes and method. Therefore, it can redefine them without affecting the superclass itself. However, a subclass still has free access to his superclass attributes and methods via `super`.
+A subclass can have its own copies of its superclass attributes and method. Therefore, it can redefine them without affecting the superclass itself. However, a subclass still has free access to his superclass attributes and methods via `super`.
 
 ```lua
 -- A base class "Window"
