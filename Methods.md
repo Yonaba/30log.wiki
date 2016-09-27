@@ -1,4 +1,4 @@
-Instances use their class _methods_. Those method are built-in within the class.
+Instances use their class _methods_.
 
 ```lua
 local maxWidth = 150 -- a maximum width
