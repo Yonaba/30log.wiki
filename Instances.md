@@ -28,7 +28,7 @@ print(appWindow.width, appWindow.height) -- outputs 720, 480
 print(Window.width, Window.height) -- outputs 150, 100, hence class attributes are left
 ````
 
-## Custom instantiation
+## Class constructors
 
 From the previous examples, one might have noticed that once an instance is created, it already shares the attributes of his class.
 
@@ -55,6 +55,27 @@ appWindow = Window()
 print(appFrame.width, appFrame.height) -- outputs 500, 500
 ````
 
+##`instanceOf()`
+
+Instances from any class have a built-in method, named `:instanceOf()` to inspect if a given instance originates from a specific class.
+For example, we want to know if `appWindow` is an instance from `Window` class.
+
+```lua
+print(appWindow:instanceOf(Window)) -- outputs true
+````
+
+It also returns _true_ even if the given class is not the direct class from which the instance originates, but rather, a superclass, as shown in the following example:
+
+```lua
+local GraphicalObject = class('GraphicalObject')
+local Rect = GraphicalObject:extend('Rect')
+local Window = Rect:extend('Window')
+local appWindow = Window()
+
+print(appWindow:instanceOf(Window)) -- outputs true
+print(appWindow:instanceOf(Rect)) -- outputs true
+print(appWindow:instanceOf(GraphicalObject)) -- outputs true
+````
 
 ## Debugging instances
 
