@@ -65,3 +65,45 @@ local aClass = class("aClass")
 local aSubClass= aClass:extend()
 print(getmetatable(aSubClass)) -- outputs "class 'aClass' (table: 0x0002cee8)"
 ````
+
+##`:classOf()`
+
+This built-in function returns _true_ when the class from which the method is called is a superclass of a given class.
+
+```lua
+local aClass = class("aClass")
+local aSubClass= aClass:extend()
+print(aClass:classOf(aSubClass)) -- outputs true
+````
+
+It also returns _true_ even if the given class is not a direct subclass, as long as they are related.
+
+```lua
+local classLevelOne = class("classLevelOne")
+local classLevelTwo = classLevelOne:extend("classLevelTwo")
+local classLevelThree = classLevelTwo:extend("classLevelThree")
+
+print(classLevelOne:classOf(classLevelTwo)) -- outputs true
+print(classLevelOne:classOf(classLevelThree)) -- also outputs true
+````
+
+##`:subclassOf()`
+
+This built-in function returns _true_ when the class from which the method is called is a subclass of a given class.
+
+```lua
+local aClass = class("aClass")
+local aSubClass= aClass:extend()
+print(aSubClass:subclassOf(aClass)) -- outputs true
+````
+
+It also returns _true_ even if the given class is not a direct superclass, as long as they are related.
+
+```lua
+local classLevelOne = class("classLevelOne")
+local classLevelTwo = classLevelOne:extend("classLevelTwo")
+local classLevelThree = classLevelTwo:extend("classLevelThree")
+
+print(classLevelThree:subclassOf(classLevelTwo)) -- outputs true
+print(classLevelThree:subclassOf(classLevelOne)) -- also outputs true
+````
