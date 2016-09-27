@@ -107,7 +107,7 @@ for key, value in pairs(v) do
 end
 ````
 
-[Lua 5.3](https://www.lua.org/manual/5.3/manual.html) introduces bitwise operators. They are also supported by *30log*.
+[Lua 5.3](https://www.lua.org/manual/5.3/manual.html) introduces bitwise operators. They are also supported by *30log*.<br/>
 Let us draw an example with bitwise AND (&), bitwise OR (|), left shift (<<) and right shift (>>) : 
 
 ```lua
