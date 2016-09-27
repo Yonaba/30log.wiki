@@ -107,3 +107,97 @@ local classLevelThree = classLevelTwo:extend("classLevelThree")
 print(classLevelThree:subclassOf(classLevelTwo)) -- outputs true
 print(classLevelThree:subclassOf(classLevelOne)) -- also outputs true
 ````
+
+##:subclasses()
+
+This is another built-in class function which returns the list of all subclasses from a given class.
+For example, let us consider the following hierarchy:
+
+```lua
+local GraphicalObject = class('GraphicalObject')
+local Rect = GraphicalObject:extend('Rect')
+local Window = Rect:extend('Window')
+local Button = Rect:extend(''Button')
+````
+
+The `GraphicalObject` class has three subclasses: `Rect`, `Window` and `Button`.
+The `Rect` class has two subclasses: `Window` and `Button`.
+
+We can list them using `:subclasses()`:
+
+```lua
+local subclasses = GraphicalObject:subclasses()
+for _, subclass in ipairs(subclasses) do print(subclass) end -- outputs 'Rect', 'Window' and 'Button'.
+
+local subclasses = Rect:subclasses()
+for _, subclass in ipairs(subclasses) do print(subclass) end -- outputs 'Window' and 'Button'.
+````
+
+Eventually, `:subclasses()` can take an optional function argument `filter`, plus a vararg to be passed as arguments to the function `filter`. This filter should be implemented according to the following prototype:
+
+```lua
+local filter(subclass, ...)
+  if someCondition then return true end
+end
+````
+
+This filter function will be applied to all the subclasses of a given class. When this filter evaluates to `false` or `nil`, the subclass will not be included in the returned collection.
+For example, we can use this filter only the direct subclasses of `GraphicalObject` class.
+
+```lua
+local direct_subclasses = GraphicalObject:subclasses(function(s)
+  return s.super == GraphicalObject
+end)
+for _, subclass in ipairs(direct_subclasses) do print(subclass) end -- outputs 'Rect'.
+````
+
+##:instances()
+
+This built-in class function returns the list of all instances from a given class.
+For example, let us consider the following hierarchy:
+
+```lua
+local GraphicalObject = class('GraphicalObject')
+local Rect = GraphicalObject:extend('Rect')
+local Window = Rect:extend('Window')
+local Button = Rect:extend(''Button')
+
+local aRect = Rect()
+local aWindow = Window()
+local aButton = Button()
+````
+
+The `Rect` class has three instances: `aRect `, `aWindow` and `aButton`.
+The `Window` class has a single instance: `aWindow`
+The `Button` class has a single instance: `aButton`
+
+This can be shown in Lua code:
+
+```lua
+local instances = Rect:instances()
+for _, instance in ipairs(instances) do print(instance) end -- outputs `aRect `, `aWindow` and `aButton`.
+
+local instances = Window:instances()
+for _, instance in ipairs(instances) do print(instance) end -- outputs `aWindow`.
+
+local instances = Button:instances()
+for _, instance in ipairs(instances) do print(instance) end -- outputs `aButton`.
+````
+
+Similarly to `:subclasses()`, `:instances()` takes an optional filter function prototyped as follows:
+
+```lua
+local filter(instance, ...)
+  if someCondition then return true end
+end
+````
+
+This filter function will be applied to all the instances of a given class. When this filter evaluates to `false` or `nil`, the instance will not be included in the returned collection.
+For example, we can use this to filter only the direct instances of `Rect` class.
+
+```lua
+local direct_instances = Rect:instances(function(s)
+  return s.class == Rect
+end)
+for _, instance in ipairs(direct_instances) do print(instance) end -- outputs 'aRect'.
+````
