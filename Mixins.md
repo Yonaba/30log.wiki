@@ -47,7 +47,7 @@ print(Button:includes(Geometry)) -- outputs true
 
 -- Let us create a subclass from Window class
 local subWindow = Window:extend()
-print(subWindow :includes(Geometry)) -- still outputs true
+print(subWindow:includes(Geometry)) -- still outputs true
 ````
 
 Finally, a mixin can be removed from a class via the built-in class method `:without()`:
@@ -58,7 +58,7 @@ print(Window:includes(Geometry)) -- outputs false
 print(Window.getArea) -- outputs nil
 ````
 
-Similarly to `:with()`, `:without()` can take a variable number or mixins to be removed to, at once. Or it can use chaining, too.
+Similarly to `:with()`, `:without()` can take a variable number or mixins to be removed from a class at once. Or it can use chaining, too.
 
 ```lua
 Window:without(mixin1, mixin2, mixin3,...)
