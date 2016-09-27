@@ -53,7 +53,7 @@ print(Window) -- outputs "class '?' (table: 0x0002cdb8)"
 ````
 
 This feature is mostly meant for debugging purposes.
-Though, the ability is left to the user to define his own `__tostring` metamethod for any class metatable.
+Yet, one can define a custom `__tostring` implementation for any class metatable.
 
 ```lua
 local Window = class('Window')
