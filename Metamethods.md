@@ -72,3 +72,55 @@ print(v1 / v2) -- outputs Vector <2.00, 0.71>
 print(- v1) -- outputs Vector <-2.00, -0.50>
 print(v1 ^ 2) -- outputs Vector <4.00, 0.25>
 ````
+
+[Lua 5.2](https://www.lua.org/manual/5.2/) introduces new metamethods, such as `__len`, `__pairs` and `__ipairs`. They are also supported by *30log*.
+Let us draw and example with `__len`:
+
+```lua
+local V = class("Vector")
+
+function V.__len(v)
+  return math.sqrt(v.x * v.x + v.y * v.y)
+end
+
+print(#V(1, 1)) -- outputs <1.412...>
+print(#V(0, 1)) -- outputs 1
+````
+
+And another example with `__pairs`:
+
+```lua
+local V = class("Vector")
+
+-- Implements a custom iterator
+function V.__pairs(v)
+  local key, value
+  return function()
+    key, value = next(v, key)
+    return key, value
+  end
+end
+
+local v = V(3, 7)
+for key, value in pairs(v) do
+  print(key, value) -- outputs 'x, 3' and 'y, 7' (in random order)
+end
+````
+
+[Lua 5.3](https://www.lua.org/manual/5.3/manual.html) introduces bitwise operators. They are also supported by *30log*.
+Let us draw an example with bitwise AND (&), bitwise OR (|), left shift (<<) and right shift (>>) : 
+
+```lua
+local V = class("Vector")
+
+function V.__band(v, n) return V(v.x & n, v.y & n) end
+function V.__bor(v, n) return V(v.x | n, v.y | n) end
+function V.__shl(v, n) return V(v.x << n, v.y << n) end
+function V.__shr(v, n) return V(v.x >> n, v.y >> n) end
+
+local v = V(2, 4)
+print(v & 2)  --outputs Vector <2.00, 0.00>
+print(v | 3)  --outputs Vector <3.00, 7.00>
+print(v << 1) --outputs Vector <4.00, 8.00>
+print(v >> 4) --outputs Vector <0.00, 0.00>
+````
