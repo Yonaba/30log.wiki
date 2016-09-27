@@ -25,6 +25,6 @@ local class = require '30log'
 * [[Methods]]
 * [[Metamethods]]
 * [[Subclasses]]
-* [[Introspection]]
 * [[Mixins]]
 * [[Singleton pattern]]
+* [[Library functions]]
