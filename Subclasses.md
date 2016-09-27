@@ -1,5 +1,5 @@
 A subclass can be derived from a class using a reserved method named `extend`.  
-Similarly to `class()`, this method also takes an optional argument `name` and an optional argument `params` as a table with named keys.  
+Similarly to `class()`, this method also takes an optional argument `name` and an optional argument `params` implemented as a table with named keys.  
 The new subclass inherits its superclass attributes and methods.
 
 ```lua
