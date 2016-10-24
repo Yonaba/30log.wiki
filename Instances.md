@@ -55,6 +55,17 @@ appWindow = Window()
 print(appFrame.width, appFrame.height) -- outputs 500, 500
 ````
 
+It is also possible to allocate a new instance via `class:create()`. In this case though, the class constructor, even if defined, will not be invoked.
+
+```lua
+local appWindow = Window:create()
+print(appWindow:instanceOf(Window)) -- outputs "true"
+print(appWindow.width, appWindow.height) -- outputs nil, nil
+
+Window.width = 250 -- Sets a default width for the class
+print(appWindow.width) -- outputs 250
+````
+
 ##`instanceOf()`
 
 Instances from any class have a built-in method, named `:instanceOf()` to inspect if a given instance originates from a specific class.
