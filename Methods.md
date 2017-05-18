@@ -27,7 +27,7 @@ In the previous example, let us use this feature to automatically cap the window
 -- The new class constructor
 function Window:init(width,height)
   self.width,self.height = width,height
-  self:cap(Window.width, Window.height)
+  self:cap()
 end
 
 --  Previous Window:cap() implementation here
