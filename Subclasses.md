@@ -160,7 +160,7 @@ For example, let us consider the following hierarchy:
 local GraphicalObject = class('GraphicalObject')
 local Rect = GraphicalObject:extend('Rect')
 local Window = Rect:extend('Window')
-local Button = Rect:extend(''Button')
+local Button = Rect:extend('Button')
 
 local aRect = Rect()
 local aWindow = Window()
