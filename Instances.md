@@ -66,7 +66,7 @@ Window.width = 250 -- Sets a default width for the class
 print(appWindow.width) -- outputs 250
 ````
 
-##`instanceOf()`
+## `instanceOf()`
 
 Instances from any class have a built-in method, named `:instanceOf()` to inspect if a given instance originates from a specific class.
 For example, we want to know if `appWindow` is an instance from `Window` class.
@@ -88,7 +88,7 @@ print(appWindow:instanceOf(Rect)) -- outputs true
 print(appWindow:instanceOf(GraphicalObject)) -- outputs true
 ````
 
-##`cast()`
+## `cast()`
 
 The class from which an instance originates can be changed via the `cast()` method.
 
