@@ -66,7 +66,7 @@ local aSubClass= aClass:extend()
 print(getmetatable(aSubClass)) -- outputs "class 'aClass' (table: 0x0002cee8)"
 ````
 
-##`:classOf()`
+## `:classOf()`
 
 This built-in function returns _true_ when the class from which the method is called is a superclass of a given class.
 
@@ -87,7 +87,7 @@ print(classLevelOne:classOf(classLevelTwo)) -- outputs true
 print(classLevelOne:classOf(classLevelThree)) -- also outputs true
 ````
 
-##`:subclassOf()`
+## `:subclassOf()`
 
 This built-in function returns _true_ when the class from which the method is called is a subclass of a given class.
 
@@ -108,7 +108,7 @@ print(classLevelThree:subclassOf(classLevelTwo)) -- outputs true
 print(classLevelThree:subclassOf(classLevelOne)) -- also outputs true
 ````
 
-##:subclasses()
+## `:subclasses()`
 
 This is another built-in class function which returns the list of all subclasses from a given class.
 For example, let us consider the following hierarchy:
@@ -151,7 +151,7 @@ end)
 for _, subclass in ipairs(direct_subclasses) do print(subclass) end -- outputs 'Rect'.
 ````
 
-##:instances()
+## `:instances()`
 
 This built-in class function returns the list of all instances from a given class.
 For example, let us consider the following hierarchy:
