@@ -1,4 +1,4 @@
-###[1.1.0](https://github.com/Yonaba/30log/releases/tag/30log-1.1.0-1)
+### [1.1.0](https://github.com/Yonaba/30log/releases/tag/30log-1.1.0-1)
 *Release date : 09/26/2016*
 
 #### New features
@@ -17,7 +17,7 @@
 * An instance of `class` is considered to be the instance of any superclass of `class`
 * A class is considered to be the subclass of any of its direct superclass's superclasses
 
-###[1.0.0](https://github.com/Yonaba/30log/releases/tag/30log-1.0.0-1)
+### [1.0.0](https://github.com/Yonaba/30log/releases/tag/30log-1.0.0-1)
 *Release date : 01/09/2015*
 
 #### New features
@@ -38,18 +38,18 @@
 * Changed `class:extend` prototype to `class:extend(name, params)`
 * Changed `tostring(class)` and `tostring(instance)` output.
 
-###[0.9.1](https://github.com/Yonaba/30log/releases/tag/30log-0.9.1-1)
+### [0.9.1](https://github.com/Yonaba/30log/releases/tag/30log-0.9.1-1)
 *Release date : 03/02/2014*
 
 * Internal objects/classes registers made tables with weak keys.
 
-###[0.9.0](https://github.com/Yonaba/30log/releases/tag/30log-0.9.0-1)
+### [0.9.0](https://github.com/Yonaba/30log/releases/tag/30log-0.9.0-1)
 *Release date : 02/07/2014*
 
 * Added `class.is` and `instance.is` to inspect inheritance relationship between two objects.
 * Removed spaces in class/instance tostring output.
 
-###[0.8.0](https://github.com/Yonaba/30log/releases/tag/30log-0.8.0-1)
+### [0.8.0](https://github.com/Yonaba/30log/releases/tag/30log-0.8.0-1)
 *Release date : 01/11/2014*
 
 * Mixins are now included with `include`, not `with`
@@ -58,14 +58,14 @@
 * Bugfixes for `30logclean` (Thanks [zorfmorf](https://github.com/zorfmorf))
 * Updated specification tests and README
 
-###[0.7.0](https://github.com/Yonaba/30log/releases/tag/30log-0.7.0-1) 
+### [0.7.0](https://github.com/Yonaba/30log/releases/tag/30log-0.7.0-1) 
 *Release date : 01/05/2014*
 
 * Fix for chained class extension attributes overriding when given a prototype (Thanks [Italo Maia](https://github.com/Yonaba/30log/issues/7))
 * Updated specs
 * Removed class-commons plugin, moved to [30logclasscommons](http://github.com/Yonaba/30logclasscommons)
 
-###[0.6.0](https://github.com/Yonaba/30log/releases/tag/30log-0.6.0-1) 
+### [0.6.0](https://github.com/Yonaba/30log/releases/tag/30log-0.6.0-1) 
 *Release date : 08/08/2013*
 
 * Added global source
@@ -78,25 +78,25 @@
 * Added performance benchmark
 * 2 whitespaces as tabs, for indentation
 
-###[0.5.0](https://github.com/Yonaba/30log/releases/tag/30log-0.5.0-1) 
+### [0.5.0](https://github.com/Yonaba/30log/releases/tag/30log-0.5.0-1) 
 *Release date : 06/13/2013*
 
 * Added mixins
 * Added clean source
 * Updated Readme and specs tests
 
-###[0.4.1](https://github.com/Yonaba/30log/releases/tag/30log-0.4.1) 
+### [0.4.1](https://github.com/Yonaba/30log/releases/tag/30log-0.4.1) 
 *Release date : 02/14/2013*
 
 * named classes
 
-###[0.4.0](https://github.com/Yonaba/30log/releases/tag/30log-0.4-0)
+### [0.4.0](https://github.com/Yonaba/30log/releases/tag/30log-0.4-0)
 *Release date : 02/13/2013*
 
 * __init can either be a table or a function
 * Added the abitlity to turn classes and objects into strings.
 
-###[0.3.0](https://github.com/Yonaba/30log/releases/tag/30log-0.3-0) 
+### [0.3.0](https://github.com/Yonaba/30log/releases/tag/30log-0.3-0) 
 *Release date : 09/01/13*
 
 * Added Class-Commons support (Thanks to [TsT2005](https://github.com/tst2005))
@@ -104,14 +104,14 @@
 * Updated Readme with chained initialization sample
 * Updated specs
 
-###[0.2.1](https://github.com/Yonaba/30log/releases/tag/30log-0.2-1)
+### [0.2.1](https://github.com/Yonaba/30log/releases/tag/30log-0.2-1)
 *Release date : 10/31/12*
 
 * Added specs
 * Added local shortcuts to global functions internally used
 * Typo fix in Readme's snippets
 
-###0.2 
+### 0.2 
 *Release date : 08/28/12*
 
 * Now returns a local function when required. No longer pollutes the global env.
@@ -119,7 +119,7 @@
 * Added version history.
 * Updated Readme
 
-###0.1 
+### 0.1 
 *Release date : 08/25/12*
 
 * Initial Release
